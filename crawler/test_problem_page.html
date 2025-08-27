@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="csrf-token" content="1756389997:aba12uLtpnmmL8ZHfiM+FZPGvrZBRJRBLa0FsxhOX0M=">
+    <meta name="renderer" content="webkit">
+    <script>
+        window.__feInitLocalTime = new Date().getTime() / 1000;
+        window.__feConfigVersion = '0a88fc86252a6529'; window.__feConfigRequest = '\/_lfe\/config';
+        window.__luoguTagVersion = 'zh\u002DCN\/2025082721'; window.__luoguTagRequest = '\/_lfe\/tags\/zh\u002DCN';
+            </script>
+    <title>P1000 超级玛丽游戏 - 洛谷</title>
+    <link rel="icon" href="https://fecdn.luogu.com.cn/favicon.ico">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'unsafe-eval' 'unsafe-inline' luogu.com *.luogu.com luogu.com.cn *.luogu.com.cn luogu.org *.luogu.org wss: blob: luoguprivate.oss-cn-hangzhou.aliyuncs.com luogu.oss-cn-hangzhou.aliyuncs.com https://challenges.cloudflare.com https://*.dun.163yun.com https://*.dun.163.com https://*.nosdn.126.net https://*.nosdn.127.net https://nos.netease.com https://cstaticdun.126.net https://cstaticdun1.126.net https://cstaticdun-v6.126.net https://acstatic-dun.126.net; img-src * data:; font-src * data:; worker-src data: blob:; frame-src https://player.bilibili.com https://www.bilibili.com https://challenges.cloudflare.com">    <script id="lentille-context" type="application/json">{"instance":"main","template":"problem.show","status":200,"locale":"zh-CN","data":{"problem":{"pid":"P1000","type":"P","title":"\u8d85\u7ea7\u739b\u4e3d\u6e38\u620f","difficulty":1,"tags":[2,108],"wantsTranslation":false,"totalSubmit":1548203,"totalAccepted":593514,"flag":5,"provider":{"uid":3,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/3.png","name":"\u6d1b\u8c37","slogan":"","badge":null,"isAdmin":true,"isBanned":false,"color":"Purple","ccfLevel":0,"xcpcLevel":0,"background":""},"contenu":{"name":"\u8d85\u7ea7\u739b\u4e3d\u6e38\u620f","background":"\u672c\u9898\u662f\u6d1b\u8c37\u7684\u8bd5\u673a\u9898\u76ee\uff0c\u53ef\u4ee5\u5e2e\u52a9\u4e86\u89e3\u6d1b\u8c37\u7684\u4f7f\u7528\u3002\n\n\u5efa\u8bae\u5b8c\u6210\u672c\u9898\u76ee\u540e\u7ee7\u7eed\u5c1d\u8bd5 [P1001](\/problem\/P1001)\u3001[P1008](\/problem\/P1008)\u3002  \n\n\u53e6\u5916\u5f3a\u70c8\u63a8\u8350[\u65b0\u7528\u6237\u5fc5\u8bfb\u5e16](\/discuss\/show\/241461)\u3002","description":"\u8d85\u7ea7\u739b\u4e3d\u662f\u4e00\u4e2a\u975e\u5e38\u7ecf\u5178\u7684\u6e38\u620f\u3002\u8bf7\u4f60\u7528\u5b57\u7b26\u753b\u7684\u5f62\u5f0f\u8f93\u51fa\u8d85\u7ea7\u739b\u4e3d\u4e2d\u7684\u4e00\u4e2a\u573a\u666f\uff1a\n\n```plain\n                ********\n               ************\n               ####....#.\n             #..###.....##....\n             ###.......######              ###            ###\n                ...........               #...#          #...#\n               ##*#######                 #.#.#          #.#.#\n            ####*******######             #.#.#          #.#.#\n           ...#***.****.*###....          #...#          #...#\n           ....**********##.....           ###            ###\n           ....****    *****....\n             ####        ####\n           ######        ######\n##############################################################\n#...#......#.##...#......#.##...#......#.##------------------#\n###########################################------------------#\n#..#....#....##..#....#....##..#....#....#####################\n##########################################    #----------#\n#.....#......##.....#......##.....#......#    #----------#\n##########################################    #----------#\n#.#..#....#..##.#..#....#..##.#..#....#..#    #----------#\n##########################################    ############\n```","formatI":"\u65e0","formatO":"\u5982\u63cf\u8ff0\u3002","hint":"**\u5e7f\u544a**\n\n\u6d1b\u8c37\u51fa\u54c1\u7684\u7b97\u6cd5\u6559\u6750\uff0c\u5e2e\u52a9\u60a8\u66f4\u7b80\u5355\u7684\u5b66\u4e60\u57fa\u7840\u7b97\u6cd5\u3002[\u3010\u5b98\u65b9\u7f51\u5e97\u7edd\u8d5e\u70ed\u5356\u4e2d\uff01\u3011\u003E\u003E\u003E](https:\/\/item.taobao.com\/item.htm?id=637730514783)\n\n[![](https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/njc7dlng.png)](https:\/\/item.taobao.com\/item.htm?id=637730514783)","locale":"zh-CN"},"content":{"name":"\u8d85\u7ea7\u739b\u4e3d\u6e38\u620f","background":"\u672c\u9898\u662f\u6d1b\u8c37\u7684\u8bd5\u673a\u9898\u76ee\uff0c\u53ef\u4ee5\u5e2e\u52a9\u4e86\u89e3\u6d1b\u8c37\u7684\u4f7f\u7528\u3002\n\n\u5efa\u8bae\u5b8c\u6210\u672c\u9898\u76ee\u540e\u7ee7\u7eed\u5c1d\u8bd5 [P1001](\/problem\/P1001)\u3001[P1008](\/problem\/P1008)\u3002  \n\n\u53e6\u5916\u5f3a\u70c8\u63a8\u8350[\u65b0\u7528\u6237\u5fc5\u8bfb\u5e16](\/discuss\/show\/241461)\u3002","description":"\u8d85\u7ea7\u739b\u4e3d\u662f\u4e00\u4e2a\u975e\u5e38\u7ecf\u5178\u7684\u6e38\u620f\u3002\u8bf7\u4f60\u7528\u5b57\u7b26\u753b\u7684\u5f62\u5f0f\u8f93\u51fa\u8d85\u7ea7\u739b\u4e3d\u4e2d\u7684\u4e00\u4e2a\u573a\u666f\uff1a\n\n```plain\n                ********\n               ************\n               ####....#.\n             #..###.....##....\n             ###.......######              ###            ###\n                ...........               #...#          #...#\n               ##*#######                 #.#.#          #.#.#\n            ####*******######             #.#.#          #.#.#\n           ...#***.****.*###....          #...#          #...#\n           ....**********##.....           ###            ###\n           ....****    *****....\n             ####        ####\n           ######        ######\n##############################################################\n#...#......#.##...#......#.##...#......#.##------------------#\n###########################################------------------#\n#..#....#....##..#....#....##..#....#....#####################\n##########################################    #----------#\n#.....#......##.....#......##.....#......#    #----------#\n##########################################    #----------#\n#.#..#....#..##.#..#....#..##.#..#....#..#    #----------#\n##########################################    ############\n```","formatI":"\u65e0","formatO":"\u5982\u63cf\u8ff0\u3002","hint":"**\u5e7f\u544a**\n\n\u6d1b\u8c37\u51fa\u54c1\u7684\u7b97\u6cd5\u6559\u6750\uff0c\u5e2e\u52a9\u60a8\u66f4\u7b80\u5355\u7684\u5b66\u4e60\u57fa\u7840\u7b97\u6cd5\u3002[\u3010\u5b98\u65b9\u7f51\u5e97\u7edd\u8d5e\u70ed\u5356\u4e2d\uff01\u3011\u003E\u003E\u003E](https:\/\/item.taobao.com\/item.htm?id=637730514783)\n\n[![](https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/njc7dlng.png)](https:\/\/item.taobao.com\/item.htm?id=637730514783)","locale":"zh-CN"},"attachments":[],"acceptSolution":false,"acceptLanguages":[5,1,2,28,3,4,11,12,27,34,7,25,8,33,15,14,19,30,31,32,21,22,17,9,16,13,23],"samples":[["","                ********\n               ************\n               ####....#.\n             #..###.....##....\n             ###.......######              ###            ###\n                ...........               #...#          #...#\n               ##*#######                 #.#.#          #.#.#\n            ####*******######             #.#.#          #.#.#\n           ...#***.****.*###....          #...#          #...#\n           ....**********##.....           ###            ###\n           ....****    *****....\n             ####        ####\n           ######        ######\n##############################################################\n#...#......#.##...#......#.##...#......#.##------------------#\n###########################################------------------#\n#..#....#....##..#....#....##..#....#....#####################\n##########################################    #----------#\n#.....#......##.....#......##.....#......#    #----------#\n##########################################    #----------#\n#.#..#....#..##.#..#....#..##.#..#....#..#    #----------#\n##########################################    ############"]],"limits":{"time":[1000],"memory":[131072]},"translation":""},"translations":{"en":{"name":"Super Mario Game","background":"This is a test problem on Luogu, designed to help users get familiar with the platform.  \n\nAfter completing this problem, it is recommended to try [P1001](\/problem\/P1001) and [P1008](\/problem\/P1008).  \n\nAdditionally, new users are strongly encouraged to read the [New User Guide](\/discuss\/show\/241461).","description":"Super Mario is a classic game. Your task is to output a scene from Super Mario using ASCII art.  \n\n```plain\n                ********\n               ************\n               ####....#.\n             #..###.....##....\n             ###.......######              ###            ###\n                ...........               #...#          #...#\n               ##*#######                 #.#.#          #.#.#\n            ####*******######             #.#.#          #.#.#\n           ...#***.****.*###....          #...#          #...#\n           ....**********##.....           ###            ###\n           ....****    *****....\n             ####        ####\n           ######        ######\n##############################################################\n#...#......#.##...#......#.##...#......#.##------------------#\n###########################################------------------#\n#..#....#....##..#....#....##..#....#....#####################\n##########################################    #----------#\n#.....#......##.....#......##.....#......#    #----------#\n##########################################    #----------#\n#.#..#....#..##.#..#....#..##.#..#....#..#    #----------#\n##########################################    ############\n```","formatI":null,"formatO":"As described.","hint":"**Advertisement**  \n\nLuogu\u0027s official algorithm textbooks can help you learn fundamental algorithms more easily.  \n[\u3010Available Now in Our Official Store!\u3011\u003E\u003E\u003E](https:\/\/item.taobao.com\/item.htm?id=637730514783)  \n\n[![](https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/njc7dlng.png)](https:\/\/item.taobao.com\/item.htm?id=637730514783)","locale":"en"},"zh-CN":{"name":"\u8d85\u7ea7\u739b\u4e3d\u6e38\u620f","background":"\u672c\u9898\u662f\u6d1b\u8c37\u7684\u8bd5\u673a\u9898\u76ee\uff0c\u53ef\u4ee5\u5e2e\u52a9\u4e86\u89e3\u6d1b\u8c37\u7684\u4f7f\u7528\u3002\n\n\u5efa\u8bae\u5b8c\u6210\u672c\u9898\u76ee\u540e\u7ee7\u7eed\u5c1d\u8bd5 [P1001](\/problem\/P1001)\u3001[P1008](\/problem\/P1008)\u3002  \n\n\u53e6\u5916\u5f3a\u70c8\u63a8\u8350[\u65b0\u7528\u6237\u5fc5\u8bfb\u5e16](\/discuss\/show\/241461)\u3002","description":"\u8d85\u7ea7\u739b\u4e3d\u662f\u4e00\u4e2a\u975e\u5e38\u7ecf\u5178\u7684\u6e38\u620f\u3002\u8bf7\u4f60\u7528\u5b57\u7b26\u753b\u7684\u5f62\u5f0f\u8f93\u51fa\u8d85\u7ea7\u739b\u4e3d\u4e2d\u7684\u4e00\u4e2a\u573a\u666f\uff1a\n\n```plain\n                ********\n               ************\n               ####....#.\n             #..###.....##....\n             ###.......######              ###            ###\n                ...........               #...#          #...#\n               ##*#######                 #.#.#          #.#.#\n            ####*******######             #.#.#          #.#.#\n           ...#***.****.*###....          #...#          #...#\n           ....**********##.....           ###            ###\n           ....****    *****....\n             ####        ####\n           ######        ######\n##############################################################\n#...#......#.##...#......#.##...#......#.##------------------#\n###########################################------------------#\n#..#....#....##..#....#....##..#....#....#####################\n##########################################    #----------#\n#.....#......##.....#......##.....#......#    #----------#\n##########################################    #----------#\n#.#..#....#..##.#..#....#..##.#..#....#..#    #----------#\n##########################################    ############\n```","formatI":"\u65e0","formatO":"\u5982\u63cf\u8ff0\u3002","hint":"**\u5e7f\u544a**\n\n\u6d1b\u8c37\u51fa\u54c1\u7684\u7b97\u6cd5\u6559\u6750\uff0c\u5e2e\u52a9\u60a8\u66f4\u7b80\u5355\u7684\u5b66\u4e60\u57fa\u7840\u7b97\u6cd5\u3002[\u3010\u5b98\u65b9\u7f51\u5e97\u7edd\u8d5e\u70ed\u5356\u4e2d\uff01\u3011\u003E\u003E\u003E](https:\/\/item.taobao.com\/item.htm?id=637730514783)\n\n[![](https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/njc7dlng.png)](https:\/\/item.taobao.com\/item.htm?id=637730514783)","locale":"zh-CN"}},"bookmarked":false,"contest":null,"vjudgeUsername":null,"lastLanguage":null,"lastCode":"","lastCodeAt":null,"recommendations":[{"pid":"P1001","type":"P","title":"A+B Problem","difficulty":1},{"pid":"P1421","type":"P","title":"\u5c0f\u7389\u4e70\u6587\u5177","difficulty":1},{"pid":"P1425","type":"P","title":"\u5c0f\u9c7c\u7684\u6e38\u6cf3\u65f6\u95f4","difficulty":1},{"pid":"P5703","type":"P","title":"\u3010\u6df1\u57fa2.\u4f8b5\u3011\u82f9\u679c\u91c7\u8d2d","difficulty":1},{"pid":"P5704","type":"P","title":"\u3010\u6df1\u57fa2.\u4f8b6\u3011\u5b57\u6bcd\u8f6c\u6362","difficulty":1}],"forum":{"name":"P1000 \u8d85\u7ea7\u739b\u4e3d\u6e38\u620f","type":2,"slug":"P1000","color":"orange-3"},"discussions":[{"id":1144074,"title":"\u9898\u5355\u5efa\u8bae","author":{"uid":1494256,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/1494256.png","name":"zhuangwenbo","slogan":"\u4fdd\u6301\u521d\u5fc3\u548c\u50b2\u9aa8\uff0c\u4e0d\u754f\u56f0\u96be\u4e0e\u632b\u6298","badge":null,"isAdmin":false,"isBanned":false,"color":"Green","ccfLevel":0,"xcpcLevel":0,"background":""},"time":1756296398},{"id":1142952,"title":"\u6d4b\u8bd5\u70b9","author":{"uid":1802993,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/1802993.png","name":"gongchengshi123","slogan":"#include\u003CC++\u52aa\u529b\u5b66\u4e60!\u003E #include\u003C\u5fc5\u56de\u5173!\u6709\u65f6\u53ef\u80fd\u4e0d\u5728\u7ebf ( \u68d5\u540d\uff0c\u5c01\u7981\u7528\u6237\uff0c\u9664\u5916\uff09\u003E","badge":null,"isAdmin":false,"isBanned":false,"color":"Blue","ccfLevel":0,"xcpcLevel":0,"background":"https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/1vzcfcpj.png"},"time":1756192881},{"id":1142462,"title":"\u50ac\u9898\u89e3\u3002\u3002","author":{"uid":929027,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/929027.png","name":"AK_AK_AK","slogan":"*\u770b\u5230\u6ee1\u5c4f\u5e55\u7684WA\uff0c\u8fd9\u4f7f\u4f60\u5145\u6ee1\u4e86\u51b3\u5fc3||\u65e0\u6761\u4ef6\u56de\u5173\uff08\u68d5\u540d\uff0c\u5c01\u7981\u7528\u6237\u9664\u5916\uff09","badge":null,"isAdmin":false,"isBanned":false,"color":"Green","ccfLevel":0,"xcpcLevel":0,"background":"https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/2qvmjd5l.png"},"time":1756125223},{"id":1141942,"title":"\u4e3a\u4ec0\u4e48\u6211\u7f16\u8bd1\u4e0d\u4e86\u52a8\u6001\uff1f","author":{"uid":1802993,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/1802993.png","name":"gongchengshi123","slogan":"#include\u003CC++\u52aa\u529b\u5b66\u4e60!\u003E #include\u003C\u5fc5\u56de\u5173!\u6709\u65f6\u53ef\u80fd\u4e0d\u5728\u7ebf ( \u68d5\u540d\uff0c\u5c01\u7981\u7528\u6237\uff0c\u9664\u5916\uff09\u003E","badge":null,"isAdmin":false,"isBanned":false,"color":"Blue","ccfLevel":0,"xcpcLevel":0,"background":"https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/1vzcfcpj.png"},"time":1756088675},{"id":1141674,"title":"\u5173\u4e8e*\u548c\u0026\u7684\u4f5c\u7528","author":{"uid":929027,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/929027.png","name":"AK_AK_AK","slogan":"*\u770b\u5230\u6ee1\u5c4f\u5e55\u7684WA\uff0c\u8fd9\u4f7f\u4f60\u5145\u6ee1\u4e86\u51b3\u5fc3||\u65e0\u6761\u4ef6\u56de\u5173\uff08\u68d5\u540d\uff0c\u5c01\u7981\u7528\u6237\u9664\u5916\uff09","badge":null,"isAdmin":false,"isBanned":false,"color":"Green","ccfLevel":0,"xcpcLevel":0,"background":"https:\/\/cdn.luogu.com.cn\/upload\/image_hosting\/2qvmjd5l.png"},"time":1756035991},{"id":1141192,"title":"\u4e3a\u4ec0\u4e48CE","author":{"uid":1663031,"avatar":"https:\/\/cdn.luogu.com.cn\/upload\/usericon\/1663031.png","name":"Crazy_zhouzifan","slogan":"\/","badge":null,"isAdmin":false,"isBanned":false,"color":"Blue","ccfLevel":0,"xcpcLevel":0,"background":""},"time":1755991928}],"locale":"zh-CN","canEdit":false},"user":null,"time":1756303597.264392,"theme":null}</script>            <script src="https://fecdn.luogu.com.cn/columba/loader.20250806-1319.js" charset="utf-8" defer></script>
+    <link rel="stylesheet" href="https://fecdn.luogu.com.cn/columba/loader.20250806-1319.css" />
+    <script src="https://fecdn.luogu.com.cn/columba/vendor.20250806-1319.js" charset="utf-8" defer></script>
+        <script type="application/ld+json">{"@context":"https:\/\/schema.org","name":"P1000 \u8d85\u7ea7\u739b\u4e3d\u6e38\u620f","description":"\u672c\u9898\u662f\u6d1b\u8c37\u7684\u8bd5\u673a\u9898\u76ee\uff0c\u53ef\u4ee5\u5e2e\u52a9\u4e86\u89e3\u6d1b\u8c37\u7684\u4f7f\u7528\u3002\n\u5efa\u8bae\u5b8c\u6210\u672c\u9898\u76ee\u540e\u7ee7\u7eed\u5c1d\u8bd5 P1001\u3001P1008\u3002  \n\u53e6\u5916\u5f3a\u70c8\u63a8\u8350\u65b0\u7528\u6237\u5fc5\u8bfb\u5e16\u3002"}</script>
+    <link rel="canonical" href="https://www.luogu.com.cn/problem/P1000" />
+            <link rel="alternate" hreflang="en" href="https://www.luogu.com.cn/problem/P1000?lang=en" />
+        <meta property="og:locale:alternate" content="en" />
+            <link rel="alternate" hreflang="zh-CN" href="https://www.luogu.com.cn/problem/P1000?lang=zh-CN" />
+        <meta property="og:locale" content="zh-CN" />
+        <meta property="og:site_name" content="洛谷" />
+    <meta property="og:title" content="P1000 超级玛丽游戏" />
+    <meta property="og:description" content="本题是洛谷的试机题目，可以帮助了解洛谷的使用。
+建议完成本题目后继续尝试 P1001、P1008。  
+另外强烈推荐新用户必读帖。" />
+    <meta property="og:url" content="https://www.luogu.com.cn/problem/P1000" />
+    <style>body {  }</style>
+</head>
+<body>
+<div id="app">
+    <noscript>
+        <h3>请<b style="color:#f00;">不要禁用</b>脚本，否则网页无法正常加载</h3>
+    </noscript>
+        <article lang="zh-CN">
+        <h1>P1000 超级玛丽游戏</h1>
+
+        <section>
+            <h2>题目背景</h2>
+            <div>
+                本题是洛谷的试机题目，可以帮助了解洛谷的使用。
+
+建议完成本题目后继续尝试 [P1001](/problem/P1001)、[P1008](/problem/P1008)。  
+
+另外强烈推荐[新用户必读帖](/discuss/show/241461)。
+            </div>
+        </section>
+        <section>
+            <h2>题目描述</h2>
+            <div>
+                                    超级玛丽是一个非常经典的游戏。请你用字符画的形式输出超级玛丽中的一个场景：
+
+```plain
+                ********
+               ************
+               ####....#.
+             #..###.....##....
+             ###.......######              ###            ###
+                ...........               #...#          #...#
+               ##*#######                 #.#.#          #.#.#
+            ####*******######             #.#.#          #.#.#
+           ...#***.****.*###....          #...#          #...#
+           ....**********##.....           ###            ###
+           ....****    *****....
+             ####        ####
+           ######        ######
+##############################################################
+#...#......#.##...#......#.##...#......#.##------------------#
+###########################################------------------#
+#..#....#....##..#....#....##..#....#....#####################
+##########################################    #----------#
+#.....#......##.....#......##.....#......#    #----------#
+##########################################    #----------#
+#.#..#....#..##.#..#....#..##.#..#....#..#    #----------#
+##########################################    ############
+```
+                            </div>
+        </section>
+
+        <section>
+            <h2>输入格式</h2>
+            <div>
+                                    无
+                            </div>
+        </section>
+
+        <section>
+            <h2>输出格式</h2>
+            <div>
+                                    如描述。
+                            </div>
+        </section>
+
+        <section>
+            <h2>说明/提示</h2>
+            <div>
+                **广告**
+
+洛谷出品的算法教材，帮助您更简单的学习基础算法。[【官方网店绝赞热卖中！】>>>](https://item.taobao.com/item.htm?id=637730514783)
+
+[![](https://cdn.luogu.com.cn/upload/image_hosting/njc7dlng.png)](https://item.taobao.com/item.htm?id=637730514783)
+            </div>
+        </section>    </article>
+</div>
+</body>
+</html>

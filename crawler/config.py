@@ -8,7 +8,7 @@ class Config:
     # 洛谷配置
     LUOGU_BASE_URL = "https://www.luogu.com.cn"
     LUOGU_PROBLEM_URL = "https://www.luogu.com.cn/problem"
-    LUOGU_LIST_URL = "https://www.luogu.com.cn/problem/list"
+    LUOGU_LIST_URL = "https://ti.luogu.com.cn/problemset"  # 更新为CSP题目列表URL
     
     # 请求配置
     REQUEST_TIMEOUT = 30
@@ -33,8 +33,14 @@ class Config:
     MAX_PROBLEMS_PER_RUN = int(os.getenv("MAX_PROBLEMS_PER_RUN", "100"))
     CRAWL_INTERVAL_HOURS = int(os.getenv("CRAWL_INTERVAL_HOURS", "24"))
     
-    # 题目类型过滤（只爬取非编程题）
-    PROBLEM_TYPES = ["choice", "fill", "judge"]  # 选择题、填空题、判断题
+    # CSP题目类型过滤
+    CSP_PROBLEM_TYPES = ["choice", "fill", "judge", "programming"]  # 包含编程题
+    
+    # CSP相关标签
+    CSP_TAGS = [
+        "CSP-J", "CSP-S", "CSP-J/S", "CSP", "信息学奥赛", "NOIP", "NOI",
+        "算法", "数据结构", "动态规划", "图论", "数学", "字符串", "搜索"
+    ]
     
     # 难度过滤
     DIFFICULTY_LEVELS = ["入门", "普及", "提高", "省选", "NOI"]

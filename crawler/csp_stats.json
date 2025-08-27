@@ -1,0 +1,31 @@
+{
+  "total_contests": 60,
+  "total_problems": 1530,
+  "crawl_time": "2025-08-27T22:42:39.294286",
+  "contest_types": {
+    "NOIP": {
+      "count": 24,
+      "total_problems": 663
+    },
+    "其他": {
+      "count": 8,
+      "total_problems": 157
+    },
+    "CSP-J": {
+      "count": 6,
+      "total_problems": 120
+    },
+    "CSP-S": {
+      "count": 13,
+      "total_problems": 266
+    },
+    "NOI": {
+      "count": 1,
+      "total_problems": 124
+    },
+    "GESP": {
+      "count": 8,
+      "total_problems": 200
+    }
+  }
+}
